@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的個人網站</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Noto Sans TC", sans-serif;
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.8;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .profile-img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #666;
+      font-size: 1.1rem;
+    }
+
+    section {
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      color: #222;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 24px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    footer {
+      text-align: center;
+      color: #888;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- 個人資訊 -->
+    <header>
+      <img src="me.jpg" alt="我的照片" class="profile-img">
+
+      <h1>你的名字</h1>
+
+      <p class="subtitle">
+        網頁設計師 / 開發者 / 創作者
+      </p>
+    </header>
+
+    <!-- 自我介紹 -->
+    <section>
+      <h2>關於我</h2>
+
+      <p>
+        你好，我是一位熱愛設計與開發的人，
+        這是我的個人網站。
+        你可以在這裡看到我的作品集與簡單介紹。
+      </p>
+    </section>
+
+    <!-- 作品 -->
+    <section>
+      <h2>我的作品</h2>
+
+      <p>
+        點擊下面按鈕即可下載或查看我的作品 PDF。
+      </p>
+
+      <a href="work.pdf" class="btn" target="_blank">
+        查看作品集
+      </a>
+    </section>
+
+    <footer>
+      © 2026 我的個人網站
+    </footer>
+
+  </div>
+
+</body>
+</html>
